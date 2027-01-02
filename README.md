@@ -1,6 +1,6 @@
 # كاشير نوليكس — تنزيل البرنامج
 
-**[تنزيل لويندوز (نسخة 2.3.2)](https://github.com/slom22/kashier-downloadsnolix/raw/main/windows/Kashier-Nolix-Setup.exe)**
+**[تنزيل لويندوز (نسخة 2.4.0)](https://github.com/slom22/kashier-downloadsnolix/raw/main/windows/Kashier-Nolix-Setup.exe)**
 
 - ويندوز 10 أو 11، 64 بت، و450 ميجا فاضية على القرص.
 - أول تشغيل يحتاج إنترنت وشيفرة تفعيل، وبعدها يستمر البيع وإضافة المنتجات والمشتريات والمصاريف بدون إنترنت، وتُرسل وحدها عند عودته.
