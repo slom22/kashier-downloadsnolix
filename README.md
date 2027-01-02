@@ -1,6 +1,6 @@
 # كاشير نوليكس — تنزيل البرنامج
 
-**[تنزيل لويندوز (نسخة 2.3.1)](https://github.com/slom22/kashier-downloadsnolix/raw/main/windows/Kashier-Nolix-Setup.exe)**
+**[تنزيل لويندوز (نسخة 2.3.2)](https://github.com/slom22/kashier-downloadsnolix/raw/main/windows/Kashier-Nolix-Setup.exe)**
 
 - ويندوز 10 أو 11، 64 بت، و450 ميجا فاضية على القرص.
 - أول تشغيل يحتاج إنترنت وشيفرة تفعيل، وبعدها يستمر البيع وإضافة المنتجات والمشتريات والمصاريف بدون إنترنت، وتُرسل وحدها عند عودته.
@@ -14,13 +14,13 @@
 بصمة ملف أندرويد 1.0.2 (SHA-256):
 
 ```
-e0d5267f1756c532603c0e1e61a39a55b5f3074e0d392a55ba71e0fc10e7e975
+e175aa7f57a3a62138abadc60954094a35a049a52b73c227a9f53799bb00867c
 ```
 
-بصمة ملف ويندوز 2.3.1 (SHA-256):
+بصمة ملف ويندوز 2.3.2 (SHA-256):
 
 ```
-6648d070205e8eac4c563a321bbbef52bfa54dd3d62a240e7a92bbcd84d9d326
+e175aa7f57a3a62138abadc60954094a35a049a52b73c227a9f53799bb00867c
 ```
 
 الموقع: https://nolixcard.lovable.app
