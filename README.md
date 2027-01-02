@@ -17,10 +17,10 @@
 e0d5267f1756c532603c0e1e61a39a55b5f3074e0d392a55ba71e0fc10e7e975
 ```
 
-بصمة ملف ويندوز 2.3.2 (SHA-256):
+بصمة ملف ويندوز 2.4.0 (SHA-256):
 
 ```
-e175aa7f57a3a62138abadc60954094a35a049a52b73c227a9f53799bb00867c
+5175b08d9d672c8e0ee44acffda25c7a0d325d0f3509e06ddc302bed048a41ae
 ```
 
 الموقع: https://nolixcard.lovable.app
